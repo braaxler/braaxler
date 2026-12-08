@@ -36,6 +36,7 @@ TypeScript · Node.js · Python · PostgreSQL · Redis · Docker · Railway · G
 
 ## Contact
 
-Open to backend, infrastructure and automation roles where I can take real ownership, learn fast and grow quickly.
+I can take a backend feature from requirements to deployment: design, implementation, tests and release.
+Open to backend, infrastructure and automation roles.
 
 Spanish (native) · English (B2)
