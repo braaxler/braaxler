@@ -1,6 +1,6 @@
 # Hi, I'm Brian 👋
 
-Final-year Software Engineering student at Duoc UC (Concepción, Chile).
+Software Engineering graduate from Duoc UC (Dec 2026), based in Concepción, Chile.
 I build backend systems, cloud infrastructure and automation.
 
 ## Projects
@@ -10,7 +10,7 @@ I lead backend, infrastructure and QA; a teammate builds the Unreal Engine clien
 Server-authoritative design with WebSockets, PostgreSQL, Redis and Railway. Tested with 150+ simulated concurrent players.
 `TypeScript · Node.js · PostgreSQL · Redis · Docker`
 
-**CampusLink**: university capstone, a mobile platform for campus communities.
+**CampusLink**: my completed university capstone, a mobile platform for campus communities.
 I work on the backend: auth, API design and data modeling.
 `Node.js · Express · PostgreSQL · Expo`
 
@@ -22,8 +22,8 @@ I work on the backend: auth, API design and data modeling.
 
 ## How I work
 
-I use Claude Code and Codex with a GitHub workflow: issues with clear requirements, isolated branches, PRs and independent review.
-I own the architecture and the final call.
+I orchestrate AI coding agents (Claude Code, Codex and Antigravity) to plan, build and review software.
+They speed up the work; I set the requirements, make the architecture decisions and have the final say.
 
 ## Experience
 
