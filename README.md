@@ -36,6 +36,6 @@ TypeScript · Node.js · Python · PostgreSQL · Redis · Docker · Railway · G
 
 ## Contact
 
-Looking for junior backend / automation roles.
+Open to backend, infrastructure and automation roles where I can take real ownership, learn fast and grow quickly.
 
 Spanish (native) · English (B2)
