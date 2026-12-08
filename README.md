@@ -1,6 +1,6 @@
 # Hi, I'm Brian 👋
 
-Software Engineering graduate from Duoc UC (Dec 2026), based in Concepción, Chile.
+Completed my Software Engineering degree at Duoc UC (Dec 2026), based in Concepción, Chile.
 I build backend systems, cloud infrastructure and automation.
 
 ## Projects
